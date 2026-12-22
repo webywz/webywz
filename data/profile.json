@@ -3,7 +3,7 @@
     "login": "webywz",
     "name": "Shoshana Dicki",
     "bio": null,
-    "publicRepos": 60,
+    "publicRepos": 59,
     "followers": 3,
     "following": 5,
     "avatarUrl": "https://avatars.githubusercontent.com/u/37465255?v=4",
@@ -154,17 +154,6 @@
       "createdAt": "2026-03-29T03:53:02Z"
     },
     {
-      "name": "claude-config",
-      "fullName": "webywz/claude-config",
-      "description": "",
-      "htmlUrl": "https://github.com/webywz/claude-config",
-      "stars": 1,
-      "forks": 0,
-      "language": "TypeScript",
-      "updatedAt": "2026-02-02T06:51:42Z",
-      "createdAt": "2026-01-04T08:36:18Z"
-    },
-    {
       "name": "UmoEditorDemo",
       "fullName": "webywz/UmoEditorDemo",
       "description": "",
@@ -232,9 +221,9 @@
     }
   ],
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 4,
-    "total": 632
+    "total": 607
   },
-  "fetchedAt": "2026-12-21T22:52:02.814Z"
+  "fetchedAt": "2026-12-22T21:15:16.465Z"
 }

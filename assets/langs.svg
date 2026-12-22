@@ -21,16 +21,16 @@
   <text x="396" y="30" text-anchor="end" fill="#565f89" font-size="10" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" letter-spacing="0.08em">tokyo-night</text>
   <text x="22" y="56" fill="#c0caf5" font-size="12" font-weight="500" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">TypeScript</text>
   <rect x="112" y="48" width="236" height="7" rx="3.5" fill="#12131c"/>
-  <rect x="112" y="48" width="142" height="7" rx="3.5" fill="#7aa2f7" opacity="0.9">
+  <rect x="112" y="48" width="137" height="7" rx="3.5" fill="#7aa2f7" opacity="0.9">
     <animate attributeName="opacity" values="0.75;0.95;0.75" dur="4.6s" begin="0.00s" repeatCount="indefinite"/>
   </rect>
-  <text x="396" y="56" text-anchor="end" fill="#565f89" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" letter-spacing="0.04em">60%</text>
+  <text x="396" y="56" text-anchor="end" fill="#565f89" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" letter-spacing="0.04em">58%</text>
   <text x="22" y="80" fill="#c0caf5" font-size="12" font-weight="500" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">JavaScript</text>
   <rect x="112" y="72" width="236" height="7" rx="3.5" fill="#12131c"/>
-  <rect x="112" y="72" width="59" height="7" rx="3.5" fill="#7dcfff" opacity="0.9">
+  <rect x="112" y="72" width="61" height="7" rx="3.5" fill="#7dcfff" opacity="0.9">
     <animate attributeName="opacity" values="0.75;0.95;0.75" dur="4.6s" begin="0.16s" repeatCount="indefinite"/>
   </rect>
-  <text x="396" y="80" text-anchor="end" fill="#565f89" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" letter-spacing="0.04em">25%</text>
+  <text x="396" y="80" text-anchor="end" fill="#565f89" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" letter-spacing="0.04em">26%</text>
   <text x="22" y="104" fill="#c0caf5" font-size="12" font-weight="500" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">Python</text>
   <rect x="112" y="96" width="236" height="7" rx="3.5" fill="#12131c"/>
   <rect x="112" y="96" width="12" height="7" rx="3.5" fill="#89b4fa" opacity="0.9">
